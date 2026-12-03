@@ -13,6 +13,7 @@ class CreatePost extends Component
 {
     #[Validate("required", message: "タイトルは必須です")]
     #[Validate("min:3", message: "タイトルは3文字以上で入力してください")]
+    #[Validate("max:255", message: "タイトルは255文字以内で入力してください")]
     public $title = "";
 
     #[Validate("required", message: "本文は必須です")]

@@ -11,7 +11,7 @@ class EditPost extends Component
 {
     public Post $post;
 
-    #[Validate('required|min:3')]
+    #[Validate('required|min:3|max:255')]
     public $title = '';
 
     #[Validate('required')]
